@@ -1,5 +1,6 @@
 ### :woman_scientist: Explanatory mode
 
+![](https://github.com/burstein-lab/genomic-nlp-server/tree/main/img/img_1.png)
 
 The map in the main display is an interactive map that supports
 zoom-in and zoom-out. Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.
