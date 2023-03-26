@@ -8,7 +8,8 @@ zoom-in and zoom-out. Upon sufficient zoom-in the points are clickable, providin
 Using the dropdown menu, select an option from the following:
 - <u>**Space:**</u> search by KEGG ortholog group identifier (KO).<br>
 For example, the KO K07464 (_cas4_):
-![img_2.png](img_2.png)
+
+![](https://github.com/burstein-lab/genomic-nlp-server/tree/main/img/img_2.png)
 Green circles mark the location of the highlighted interactive points of _cas4_ representatives.
 
 
@@ -18,7 +19,8 @@ By clicking on an interactive point
 
 - <u>**Label:**</u> filter the space to highlight specific function.
 For example, the label "Bacterial Motility Proteins":
-![img_3.png](img_3.png)
+
+![](https://github.com/burstein-lab/genomic-nlp-server/tree/main/img/img_3.png)
 
 Bacterial Motility proteins are highlighted as interactive points.
 
