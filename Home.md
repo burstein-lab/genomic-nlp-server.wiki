@@ -11,5 +11,5 @@ Weights and trained model are available on the paper's [GitHub repository](https
 # Getting started
 
 The application contains two main modes:
-- :woman_scientist: Explanatory mode
-- :microscope: Predictive mode
+- :woman_scientist: [Explanatory mode](https://github.com/burstein-lab/genomic-nlp-server/wiki/Explanatory-mode)
+- :microscope: [Predictive mode](https://github.com/burstein-lab/genomic-nlp-server/wiki/Predictive-mode)
