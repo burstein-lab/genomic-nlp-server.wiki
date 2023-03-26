@@ -1,7 +1,6 @@
 # :dna: GeNLP
 **GeNLP: An interactive web application for microbial gene exploration and prediction**
 
-<img width="1298" alt="image" src="https://user-images.githubusercontent.com/21245005/227779692-4b8aadec-c560-4398-808f-36bb5ba28137.png">
 
 This repository contains the implementation of *GeNLP*, a user-friendly web server to explore gene relationships!<br>
 The server is based on a pre-trained published language model:<br>
