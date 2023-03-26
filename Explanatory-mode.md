@@ -1,5 +1,6 @@
 ### :woman_scientist: Explanatory mode
-![img_1.png](img_1.png)
+
+
 The map in the main display is an interactive map that supports
 zoom-in and zoom-out. Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.
 
