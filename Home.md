@@ -15,48 +15,75 @@ The application contains two main modes:
 - :microscope: [Predictive mode](https://github.com/burstein-lab/genomic-nlp-server/wiki/Predictive-mode)
 
 ## :woman_scientist: Explanatory mode
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image1.png?raw=true" width="700" height="390"> 
 
-![](https://github.com/burstein-lab/genomic-nlp-server/blob/53de660c76220ca569ddd8b6b4cf8889e1a9932a/img/img_1.png)
+<br>
+The map in the main display is an interactive map, where each gene is represented by a dot. The map is color-coded by functional group, where unknown proteins are colored in light grey. The map supports zoom-in and zoom-out.<br>
+Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.
 
-The map in the main display is an interactive map that supports
-zoom-in and zoom-out. Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.
-
+### Modes information panel
 Using the dropdown menu, select an option from the following:
-- <u>**Space:**</u> search by KEGG ortholog group identifier (KO).<br>
-For example, the KO K07464 (_cas4_):
+- <u>**Kegg KO:**</u> search by KEGG ortholog group identifier (KO).<br><br>
+For example, the KO `K07464` (_cas4_):
 
-![](https://github.com/burstein-lab/genomic-nlp-server/blob/53de660c76220ca569ddd8b6b4cf8889e1a9932a/img/img_2.png) <br> 
-Green circles mark the location of the highlighted interactive points of _cas4_ representatives.
-
-
-- <u>**KO/ Hypo:**</u> search by KEGG ortholog group identifier (KO) or by a hypothetical identifier (used for uncharacterized genes).<br> 
-Multiple selections are supported.<br>
-By clicking on an interactive point two panels appear:`Closet Neighbors` and `Gene Predictions`. <br><br> 
-Above the panels we provide some information about the gene, this information may change for known\ unknown genes.<br> 
-
-<img width="484" alt="image" src="https://user-images.githubusercontent.com/21245005/229501916-21c9a614-22d6-45f7-9179-12e0c739d467.png">
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image2.png?raw=true" width="700" height="390">
 <br> 
-For hypothetical proteins the field `Trusted prediction` denotes whether the prediction assigned by the model is reliable.<br> 
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/21245005/229503143-6c5dee99-cc1f-4a49-a04b-a04d48539f01.png">
+The yellow circles mark the location of the highlighted interactive points of _cas4_ representatives.
+<br>
 
+- <u>**Functional category:**</u> Highlight specific functional category.
+For example, selecting `Bacterial Motility Proteins` will result in all related proteins being highlighted as interactive points:
+
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image3.png?raw=true" width="700" height="390"> <br> 
+
+
+- <u>**Gene description:**</u> Highlight genes sharing the same gene description.
+For example, selecting `CRISPR system Cascade subunit casB` will result in all related proteins being highlighted as interactive points:
+
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image4.png?raw=true" width="700" height="390">
+ <br> 
+
+- <u>**Gene Name:**</u> Highlight genes according to their gene name.
+For example, selecting `cas3` will result in all related proteins being highlighted as interactive points:
+
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image5.png?raw=true" width="700" height="390">
+ <br> 
+In this detailed zoom-in resolution, it is important to observe that all points are interactive, and the selected points 
+identified as _cas3_ are distinctly highlighted with a white edge color.
+<br>
+
+- <u>**Neighbors:**</u> Highlight the 10-closest genes for a selected gene family.
+For example, selecting the word `CRISPR` (which corresponds to a CRISPR array identifier will highlight its neighbors as interactive points:
+
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image6.png?raw=true" width="700" height="390">
+ <br> 
+Notice: The distance calculations were performed in a 300-dimensional space. As a result, it is possible that the genes closest to each other may appear to be far apart in the two-dimensional projections.<br>
+
+- <u>**Model word:**</u> search by KEGG ortholog group (KO) sub-cluster or by a hypothetical identifier (used for uncharacterized genes).Multiple selections are supported. The aforementioned description also applies when selecting points in interactive mode. <br>
+
+When selecting a specific word (point), we offer relevant information about the associated gene, which may vary depending on whether the gene is known or unknown. Furthermore, we provide two interactive panels: `NEIGHBORS` and `GENE PREDICTIONS`, offering additional interactive functionalities for further exploration and analysis. <br><br> 
+
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image7.png?raw=true" width="700" height="390">
+ <br> 
+
+For hypothetical proteins the field `Prediction confidence` denotes whether the prediction assigned by the model is reliable.<br> 
+
+Upon selecting the `NEIGHBORS` tab, a graph displaying the ten closest gene families will be presented. Clicking on a specific neighbor within the graph will trigger a zoom-in effect on the corresponding neighboring genes, providing a more detailed view.
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image8.png?raw=true" width="700" height="390">
+<br> 
+
+Upon selecting the `GENE PREDICTION` tab, a graph displaying the prediction score per inspected category will be presented.
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image9.png?raw=true" width="700" height="390">
+<br>  
+
+You have the option to download all the results by utilizing the designated download button, including gene family sequences, neighbor information, and predictions. However, please note that the `Gene Predictions` feature is disabled for known genes. 
 <br> <br> 
-
-Notice that for known genes `Gene Predictions` is disabled. 
-<br> <br> 
-
-- <u>**Label:**</u> filter the space to highlight specific function.
-For example, the label "Bacterial Motility Proteins":
-
-![](https://github.com/burstein-lab/genomic-nlp-server/blob/53de660c76220ca569ddd8b6b4cf8889e1a9932a/img/img_3.png)
-
-Bacterial Motility proteins are highlighted as interactive points.
-
-- <u>**Gene:**</u> search by gene name.
-- <u>**Neighbors:**</u>	given gene family identifier and a number k, highlight the k-closest gene families in the space.   
 
 ## :microscope: Predictive mode
 
-This mode allows users to submit a sequence query in Fasta format or by direct pasting a protein sequence.<br>
+This mode allows users to submit a sequence query in Fasta format or by direct pasting a protein sequence (with a proceeding `>`).<br>
 The web server will provide the predictions for a specific gene or set of genes. 
 
-![](https://github.com/burstein-lab/genomic-nlp-server/blob/53de660c76220ca569ddd8b6b4cf8889e1a9932a/img/img_4.png)
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image10.png?raw=true" width="700" height="390">
+
+The results will be accessible for download and will be displayed in the information bar on the left. This will encompass essential information about each gene family, along with details regarding the quality of the hit when mapping a sequence to a model word in our database. It is important to note that we only support sequences that exhibit a substantial hit to our database. Sequences that are rare or do not demonstrate a significant hit may not be linked to our resources, as the model was not trained on them.
