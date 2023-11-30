@@ -84,7 +84,7 @@ Upon selecting the `FUNC PRED` tab, a graph displaying the prediction score per 
 
 <br> 
 
-In the `TAX MAP` tab, a graph showcases the taxonomic distribution at the order level for genes obtained from identified organisms within the database. The top 10 orders are displayed, while the remaining categories are consolidated under 'other.' Additionally, the percentage of genes mapped to a recognized taxonomy within the entire gene family is provided.
+In the `TAX MAP` tab, a graph showcases the taxonomic distribution at the order level for genes obtained from identified organisms within the database. The top 10 orders are displayed, while the remaining categories are consolidated under 'other.' Additionally, the percentage of genes mapped to a known taxonomy within the entire gene family is provided.
 <br> 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image9.1.png?raw=true" width="840" height="390">
 <br>  
