@@ -74,6 +74,7 @@ When selecting a specific word (point), we offer relevant information about the 
 For hypothetical proteins the field `Prediction confidence` denotes whether the prediction assigned by the model is reliable.<br> 
 
 Upon selecting the `NEIGHBORS` tab, a graph displaying the ten closest gene families will be presented. Clicking on a specific neighbor within the graph will trigger a zoom-in effect on the corresponding neighboring genes, providing a more detailed view.
+<br>
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image8.png?raw=true" width="840" height="390">
 <br> 
 
