@@ -19,16 +19,21 @@ The application contains two main modes:
 
 <br>
 The map in the main display is an interactive map, where each gene is represented by a dot. The map is color-coded by functional group, where unknown proteins are colored in light grey. The map supports zoom-in and zoom-out.<br>
-Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.
+Upon sufficient zoom-in the points are clickable, providing additional information on a given gene family.<br>
+<br>
+The data points are color-coded based on their functional groups, which have been adapted from the KEGG (Kyoto Encyclopedia of Genes and Genomes) database. A legend depicting these functional groups is located in the bottom left corner of the visualization.
+<br>
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image1.1.png?raw=true" width="840" height="390"> 
+
 
 ### Modes information panel
 Using the dropdown menu, select an option from the following:
-- <u>**Kegg KO:**</u> search by KEGG ortholog group identifier (KO).<br><br>
+- <u>**KEGG ortholog:**</u> search by KEGG ortholog group identifier (KO).<br><br>
 For example, the KO `K07464` (_cas4_):
-
+<br>
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image2.png?raw=true" width="840" height="390">
 <br> 
-The yellow circles mark the location of the highlighted interactive points of _cas4_ representatives.
+The orange circles mark the location of the highlighted interactive points of _cas4_ representatives.
 <br>
 
 - <u>**Functional category:**</u> Highlight specific functional category.
@@ -59,9 +64,9 @@ For example, selecting the word `CRISPR` (which corresponds to a CRISPR array id
  <br> 
 Notice: The distance calculations were performed in a 300-dimensional space. As a result, it is possible that the genes closest to each other may appear to be far apart in the two-dimensional projections.<br>
 
-- <u>**Model word:**</u> search by KEGG ortholog group (KO) sub-cluster or by a hypothetical identifier (used for uncharacterized genes).Multiple selections are supported. The aforementioned description also applies when selecting points in interactive mode. <br>
+- <u>**Model word:**</u> search by KEGG ortholog group (KO) sub-cluster or by a hypothetical identifier (used for uncharacterized genes). Multiple selections are supported. The aforementioned description also applies when selecting points in interactive mode. <br>
 
-When selecting a specific word (point), we offer relevant information about the associated gene, which may vary depending on whether the gene is known or unknown. Furthermore, we provide two interactive panels: `NEIGHBORS` and `GENE PREDICTIONS`, offering additional interactive functionalities for further exploration and analysis. <br><br> 
+When selecting a specific word (point), we offer relevant information about the associated gene, which may vary depending on whether the gene is known or unknown. Furthermore, we provide two interactive panels: `NEIGHBORS`, `FUNC PRED`, and `TAX MAP`, offering additional interactive functionalities for further exploration and analysis. <br><br> 
 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image7.png?raw=true" width="840" height="390">
  <br> 
@@ -72,11 +77,19 @@ Upon selecting the `NEIGHBORS` tab, a graph displaying the ten closest gene fami
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image8.png?raw=true" width="840" height="390">
 <br> 
 
-Upon selecting the `GENE PREDICTION` tab, a graph displaying the prediction score per inspected category will be presented.
+Upon selecting the `FUNC PRED` tab, a graph displaying the prediction score per inspected category will be presented.
+<br> 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image9.png?raw=true" width="840" height="390">
 <br>  
 
-You have the option to download all the results by utilizing the designated download button, including gene family sequences, neighbor information, and predictions. However, please note that the `Gene Predictions` feature is disabled for known genes. 
+<br> 
+
+In the `TAX MAP` tab, a graph showcases the taxonomic distribution at the order level for genes obtained from identified organisms within the database. The top 10 orders are displayed, while the remaining categories are consolidated under 'other.' Additionally, the percentage of genes mapped to a recognized taxonomy within the entire gene family is provided.
+<br> 
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image9.1.png?raw=true" width="840" height="390">
+<br>  
+
+You can download all the results by utilizing the designated download button, including gene family sequences, neighbor information, and predictions. Please take into consideration that the functionality prediction feature (`FUNC PRED`) is deactivated for known genes, and the taxonomic mapping (`TAX MAP`) is exclusively accessible for genes that have appeared in the WGS Genomes dataset. 
 <br> <br> 
 
 ## :microscope: Predictive mode
