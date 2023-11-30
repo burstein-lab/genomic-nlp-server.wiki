@@ -15,7 +15,7 @@ The application contains two main modes:
 - :microscope: [Predictive mode](https://github.com/burstein-lab/genomic-nlp-server/wiki/Predictive-mode)
 
 ## :woman_scientist: Explanatory mode
-<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image1.png?raw=true" width="700" height="390"> 
+<img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image1.png?raw=true" width="800" height="390"> 
 
 <br>
 The map in the main display is an interactive map, where each gene is represented by a dot. The map is color-coded by functional group, where unknown proteins are colored in light grey. The map supports zoom-in and zoom-out.<br>
