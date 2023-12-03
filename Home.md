@@ -62,7 +62,7 @@ For example, selecting the word `CRISPR` (which corresponds to a CRISPR array id
 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image6.png?raw=true" width="840" height="390">
  <br> 
-Notice: The distance calculations were performed in a 300-dimensional space. As a result, it is possible that the genes closest to each other may appear to be far apart in the two-dimensional projections.<br>
+Notice: The distance calculations were performed in a 300-dimensional space. As a result, it is possible that the genes closest to each other may appear to be far apart in the two-dimensional projections. A banner noting this appears when entering the web application, and again when performing a search for neighbors.<br>
 
 - <u>**Model word:**</u> search by KEGG ortholog group (KO) sub-cluster or by a hypothetical identifier (used for uncharacterized genes). Multiple selections are supported. The aforementioned description also applies when selecting points in interactive mode. <br>
 
@@ -71,7 +71,7 @@ When selecting a specific word (point), we offer relevant information about the 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image7.png?raw=true" width="840" height="390">
  <br> 
 
-For hypothetical proteins the field `Prediction confidence` denotes whether the prediction assigned by the model is reliable.<br> 
+For hypothetical proteins, the field `Prediction confidence` denotes whether the prediction assigned by the model is reliable. The score is obtained by the functional classifier, high prediction confidence stands for a score that passed our defined cutoff, whereas low prediction confidence is for scores below the cutoff (for more technical details see the manuscript). <br> 
 
 Upon selecting the `NEIGHBORS` tab, a graph displaying the ten closest gene families will be presented. Clicking on a specific neighbor within the graph will trigger a zoom-in effect on the corresponding neighboring genes, providing a more detailed view.
 <br>
@@ -95,7 +95,7 @@ You can download all the results by utilizing the designated download button, in
 
 ## :microscope: Predictive mode
 
-This mode allows users to submit a sequence query in Fasta format or by direct pasting a protein sequence (with a proceeding `>`).<br>
+This mode allows users to submit a sequence query in Fasta format or by directly pasting a protein sequence (with a proceeding `>`).<br>
 The web server will provide the predictions for a specific gene or set of genes. 
 
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image10.png?raw=true" width="840" height="390">
