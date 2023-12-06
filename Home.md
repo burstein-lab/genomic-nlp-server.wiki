@@ -33,7 +33,7 @@ For example, the KO `K07464` (_cas4_):
 <br>
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image2.png?raw=true" width="840" height="390">
 <br> 
-The orange circles mark the location of the highlighted interactive points of _cas4_ representatives.
+The orange circles mark the location of the highlighted interactive points of cas4 representatives.
 <br>
 
 - <u>**Functional category:**</u> Highlight specific functional category.
@@ -54,7 +54,7 @@ For example, selecting `cas3` will result in all related proteins being highligh
 <img src="https://github.com/burstein-lab/genomic-nlp-server/blob/main/img/image5.png?raw=true" width="840" height="390">
  <br> 
 In this detailed zoom-in resolution, it is important to observe that all points are interactive, and the selected points 
-identified as _cas3_ are distinctly highlighted with a white edge color.
+identified as cas3 are distinctly highlighted with a white edge color.
 <br>
 
 - <u>**Neighbors:**</u> Highlight the 10-closest genes for a selected gene family.
